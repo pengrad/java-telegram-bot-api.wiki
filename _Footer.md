@@ -1,0 +1,1 @@
+https://github.com/pengrad/java-telegram-bot-api/releases/tag/10.4.0
